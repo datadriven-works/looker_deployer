@@ -9,3 +9,7 @@ The folder .devcontainer manages the dokerfile for the development enviroment.
 ## Requirements
 
 You can add new requirements in requirements.in file and then use the Makefile commands to compile and sync the new requirements
+
+## Looker Deployer
+
+This is a development container to use [Looker Deployer](https://github.com/looker-open-source/looker_deployer)
