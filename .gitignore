@@ -143,3 +143,4 @@ dmypy.json
 ###########
 
 /secrets
+looker.ini
