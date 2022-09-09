@@ -5,3 +5,4 @@ RUN apt -y install ruby ruby-dev
 RUN gem install gazer
 
 RUN pip install looker-deployer
+RUN pip install henry
