@@ -4,9 +4,17 @@
 		"dockerfile": "Dockerfile",
 		"context": ".."
 	},
-	"extensions": [
-		"ms-python.python",
-		"ms-toolsai.jupyter"
-	],
-	"postCreateCommand": "pip install pip-tools && pip-sync requirements.txt requirements-dev.txt"
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"ms-azuretools.vscode-docker",
+				"ms-python.python",
+				"ms-toolsai.jupyter",
+				"ms-python.flake8",
+				"ms-python.mypy-type-checker",
+				"eeyore.yapf"
+			]
+		}
+	},
+	"postCreateCommand": "pip install pip-tools && pip install -r requirements.txt -r requirements-dev.txt"
 }

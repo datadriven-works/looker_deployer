@@ -4,21 +4,20 @@
 #
 #    pip-compile requirements-dev.in
 #
-attrs==22.1.0
+attrs==24.2.0
     # via
     #   -c requirements.txt
     #   flake8-annotations
     #   flake8-eradicate
-    #   pytest
-bandit==1.7.4
+bandit==1.7.9
     # via flake8-bandit
-eradicate==2.1.0
+eradicate==2.3.0
     # via flake8-eradicate
-exceptiongroup==1.0.4
+exceptiongroup==1.2.2
     # via
     #   -c requirements.txt
     #   pytest
-flake8==5.0.4
+flake8==7.1.1
     # via
     #   -r requirements-dev.in
     #   flake8-annotations
@@ -29,80 +28,91 @@ flake8==5.0.4
     #   flake8-print
     #   flake8-quotes
     #   pep8-naming
-flake8-annotations==2.9.1
+flake8-annotations==3.1.1
     # via -r requirements-dev.in
 flake8-bandit==4.1.1
     # via -r requirements-dev.in
-flake8-builtins==2.0.1
+flake8-builtins==2.5.0
     # via -r requirements-dev.in
-flake8-commas==2.1.0
+flake8-commas==4.0.0
     # via -r requirements-dev.in
-flake8-eradicate==1.4.0
+flake8-eradicate==1.5.0
     # via -r requirements-dev.in
 flake8-import-order==0.18.2
     # via -r requirements-dev.in
 flake8-print==5.0.0
     # via -r requirements-dev.in
-flake8-quotes==3.3.1
+flake8-quotes==3.4.0
     # via -r requirements-dev.in
-flake8-variables-names==0.0.5
+flake8-variables-names==0.0.6
     # via -r requirements-dev.in
-gitdb==4.0.10
-    # via gitpython
-gitpython==3.1.29
-    # via bandit
-iniconfig==1.1.1
+importlib-metadata==8.5.0
+    # via yapf
+iniconfig==2.0.0
     # via pytest
+markdown-it-py==3.0.0
+    # via rich
 mccabe==0.7.0
     # via flake8
-mypy==0.991
+mdurl==0.1.2
+    # via markdown-it-py
+mypy==1.11.2
     # via
     #   -r requirements-dev.in
     #   sqlalchemy-stubs
-mypy-extensions==0.4.3
+mypy-extensions==1.0.0
     # via mypy
-packaging==22.0
+numpy==2.0.2
+    # via pandas-stubs
+packaging==24.1
     # via pytest
-pandas-stubs==1.5.2.221124
+pandas-stubs==2.2.2.240807
     # via -r requirements-dev.in
-pbr==5.11.0
+pbr==6.1.0
     # via stevedore
-pep8-naming==0.13.2
+pep8-naming==0.14.1
     # via -r requirements-dev.in
-pluggy==1.0.0
+platformdirs==4.3.2
+    # via yapf
+pluggy==1.5.0
     # via pytest
-pycodestyle==2.9.1
+pycodestyle==2.12.1
     # via
     #   flake8
     #   flake8-import-order
     #   flake8-print
-pyflakes==2.5.0
+pyflakes==3.2.0
     # via flake8
-pytest==7.2.0
+pygments==2.18.0
+    # via rich
+pytest==8.3.3
     # via -r requirements-dev.in
-pyyaml==6.0
+pyyaml==6.0.2
     # via
     #   -c requirements.txt
     #   bandit
-smmap==5.0.0
-    # via gitdb
+rich==13.8.1
+    # via bandit
 sqlalchemy-stubs==0.4
     # via -r requirements-dev.in
-stevedore==4.1.1
+stevedore==5.3.0
     # via bandit
 tomli==2.0.1
     # via
     #   mypy
     #   pytest
-types-pytz==2022.6.0.1
+    #   yapf
+types-pytz==2024.2.0.20240913
     # via pandas-stubs
-typing-extensions==4.4.0
+typing-extensions==4.12.2
     # via
     #   -c requirements.txt
     #   mypy
     #   sqlalchemy-stubs
-yapf==0.32.0
+yapf==0.40.2
     # via -r requirements-dev.in
+zipp==3.20.2
+    # via importlib-metadata
 
 # The following packages are considered to be unsafe in a requirements file:
 # setuptools

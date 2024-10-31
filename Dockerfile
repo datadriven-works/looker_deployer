@@ -1,9 +1,7 @@
-FROM python:3.9-buster
+FROM python:3.9-slim
 
 RUN apt update
 RUN apt -y install ruby ruby-dev
-
-RUN gem install public_suffix -v 4.0.7
 RUN gem install gazer
 
 RUN pip install looker-deployer
